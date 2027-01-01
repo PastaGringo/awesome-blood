@@ -98,6 +98,7 @@ This is an unofficial list.
 - [Blust](https://github.com/amragaey/blust) [![GitHub stars](https://img.shields.io/github/stars/amragaey/blust?style=flat-square&logo=github)](https://github.com/amragaey/blust) - Web framework for building HTTP APIs in Blood.
 - [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) [![GitHub stars](https://img.shields.io/github/stars/ThreeNativeHQ/threeblood?style=flat-square&logo=github)](https://github.com/ThreeNativeHQ/threeblood) - Three.js-style API for Blood, targeting the browser and native platforms.
 - [hemoglob](https://github.com/Twigpine/hemoglob) [![GitHub stars](https://img.shields.io/github/stars/Twigpine/hemoglob?style=flat-square&logo=github)](https://github.com/Twigpine/hemoglob) - Unofficial Blood port of the minimatch glob-matching library.
+- [Tokiobleeds](https://github.com/yuriharrison/Tokiobleeds) [![GitHub stars](https://img.shields.io/github/stars/yuriharrison/Tokiobleeds?style=flat-square&logo=github)](https://github.com/yuriharrison/Tokiobleeds) - Manage nonblocking TCP sockets and bounded parallel jobs in Blood.
 
 ### Applications
 
