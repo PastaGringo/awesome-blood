@@ -138,6 +138,7 @@ This is an unofficial list.
 - [croc-bleed](https://github.com/LogicIncZo/croc-bleed) [![GitHub stars](https://img.shields.io/github/stars/LogicIncZo/croc-bleed?style=flat-square&logo=github)](https://github.com/LogicIncZo/croc-bleed) - Clean-room Blood implementation of the croc end-to-end encrypted file-transfer protocol.
 - [AIMP Bridge](https://github.com/kaisersong/aimp-bridge) [![GitHub stars](https://img.shields.io/github/stars/kaisersong/aimp-bridge?style=flat-square&logo=github)](https://github.com/kaisersong/aimp-bridge) - Local bridge, CLI and MCP server for AIMP Network, with protocol decisions and permission checks written in Blood.
 - [BloodLineGate](https://www.tzar.tech/bloodlinegate) - API gateway written in Blood Lang that imports routes from Kong, Traefik, APISIX and Spring Cloud Gateway.
+- [Coldblood](https://github.com/0motionguy/coldblood) [![GitHub stars](https://img.shields.io/github/stars/0motionguy/coldblood?style=flat-square&logo=github)](https://github.com/0motionguy/coldblood) - Turns web pages, PDFs and Office files into Markdown and crawls websites; its engines are Blood, built to WebAssembly.
 
 ## Community
 
