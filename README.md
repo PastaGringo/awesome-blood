@@ -57,6 +57,8 @@ This is an unofficial list.
 - [Rust to Blood](https://github.com/FrancescoXX/rust-to-blood) [![GitHub stars](https://img.shields.io/github/stars/FrancescoXX/rust-to-blood?style=flat-square&logo=github)](https://github.com/FrancescoXX/rust-to-blood) - Side-by-side examples and benchmarks for Rust developers.
 - [Learn Blood](https://blood.so/learn/) - Community book and lessons covering borrowing, effects, testing and concurrency.
 - [Blood for Coding Agents](https://github.com/anomalyco/blood/blob/dev/skills/blood/SKILL.md) - Official instructions for coding agents that write Blood.
+- [Learn Blood Syntax by Building a Quiz Scorer](https://gauab.com/en/articles/blood-programming-language-syntax-quiz) - GAUAB tutorial on functions, enums, pattern matching, structs and tests.
+- [Testing a Quiz Deadline with Blood's Typed Effects](https://gauab.com/en/articles/blood-typed-effects-clock-testing) - GAUAB guide to typed effects, fixed clocks, failures and property tests.
 
 ### Articles
 
@@ -85,6 +87,9 @@ This is an unofficial list.
 - [Blood Scanner](https://github.com/hashgraph-online/blood-scanner) [![GitHub stars](https://img.shields.io/github/stars/hashgraph-online/blood-scanner?style=flat-square&logo=github)](https://github.com/hashgraph-online/blood-scanner) - Security scanner and linter for Blood projects.
 - [Cells](https://github.com/R3DIANCE/cells) [![GitHub stars](https://img.shields.io/github/stars/R3DIANCE/cells?style=flat-square&logo=github)](https://github.com/R3DIANCE/cells) - Searchable community index of Blood packages.
 - [Blood Bank](https://github.com/consolelabs/bloodbank) [![GitHub stars](https://img.shields.io/github/stars/consolelabs/bloodbank?style=flat-square&logo=github)](https://github.com/consolelabs/bloodbank) - Directory of Blood packages that checks whether each one installs and type-checks.
+- [FLM](https://github.com/dev1lsconf/flm-harness) [![GitHub stars](https://img.shields.io/github/stars/dev1lsconf/flm-harness?style=flat-square&logo=github)](https://github.com/dev1lsconf/flm-harness) - Terminal agent harness written in Blood, with a TUI, streaming and local tools that require permission.
+- [BloodRAG](https://github.com/KnightShadows/BloodRAG) [![GitHub stars](https://img.shields.io/github/stars/KnightShadows/BloodRAG?style=flat-square&logo=github)](https://github.com/KnightShadows/BloodRAG) - Local code and documentation RAG and web-extraction MCP server written in Blood.
+- [Blood Impact](https://github.com/arsyadal/blood-impact) [![GitHub stars](https://img.shields.io/github/stars/arsyadal/blood-impact?style=flat-square&logo=github)](https://github.com/arsyadal/blood-impact) - Local MCP server that reports a Blood function's signature, callers and selected tests before a change.
 
 ## Libraries & Projects
 
@@ -98,6 +103,10 @@ This is an unofficial list.
 - [Blust](https://github.com/amragaey/blust) [![GitHub stars](https://img.shields.io/github/stars/amragaey/blust?style=flat-square&logo=github)](https://github.com/amragaey/blust) - Web framework for building HTTP APIs in Blood.
 - [ThreeBlood](https://github.com/ThreeNativeHQ/threeblood) [![GitHub stars](https://img.shields.io/github/stars/ThreeNativeHQ/threeblood?style=flat-square&logo=github)](https://github.com/ThreeNativeHQ/threeblood) - Three.js-style API for Blood, targeting the browser and native platforms.
 - [hemoglob](https://github.com/Twigpine/hemoglob) [![GitHub stars](https://img.shields.io/github/stars/Twigpine/hemoglob?style=flat-square&logo=github)](https://github.com/Twigpine/hemoglob) - Unofficial Blood port of the minimatch glob-matching library.
+- [blood-uuid](https://github.com/nx2io/blood-uuid) [![GitHub stars](https://img.shields.io/github/stars/nx2io/blood-uuid?style=flat-square&logo=github)](https://github.com/nx2io/blood-uuid) - Generates, parses and orders RFC 9562 UUIDs, including v4, v5 and v7.
+- [html-to-docx for Blood](https://github.com/TurboDocx/html-to-docx-blood) [![GitHub stars](https://img.shields.io/github/stars/TurboDocx/html-to-docx-blood?style=flat-square&logo=github)](https://github.com/TurboDocx/html-to-docx-blood) - Converts HTML into Word documents; a Blood port of TurboDocx html-to-docx.
+- [Noble Blood](https://github.com/tunnckoCoreHQ/noble-blood) [![GitHub stars](https://img.shields.io/github/stars/tunnckoCoreHQ/noble-blood?style=flat-square&logo=github)](https://github.com/tunnckoCoreHQ/noble-blood) - Cryptography library for Blood with hashes, curves, signatures, encryption and post-quantum key exchange.
+- [Bleam](https://github.com/dl-alexandre/bleam) [![GitHub stars](https://img.shields.io/github/stars/dl-alexandre/bleam?style=flat-square&logo=github)](https://github.com/dl-alexandre/bleam) - Experimental BEAM runtime written in Blood that runs compiled Erlang and Elixir modules.
 
 ### Applications
 
@@ -112,6 +121,23 @@ This is an unofficial list.
 - [llama.blood by Heman10x-NGU](https://github.com/Heman10x-NGU/llama.blood) [![GitHub stars](https://img.shields.io/github/stars/Heman10x-NGU/llama.blood?style=flat-square&logo=github)](https://github.com/Heman10x-NGU/llama.blood) - LLM inference engine written in Blood for Apple Metal and NVIDIA CUDA.
 - [llama.blood by elberacasa](https://github.com/elberacasa/llama.blood) [![GitHub stars](https://img.shields.io/github/stars/elberacasa/llama.blood?style=flat-square&logo=github)](https://github.com/elberacasa/llama.blood) - GGUF inference engine written in pure Blood.
 - [microgpt-blood](https://github.com/vixhal-baraiya/microgpt-blood) [![GitHub stars](https://img.shields.io/github/stars/vixhal-baraiya/microgpt-blood?style=flat-square&logo=github)](https://github.com/vixhal-baraiya/microgpt-blood) - Pure Blood implementation of a small GPT for training and inference.
+- [Tian Dao](https://github.com/iyihuyluruh-arch/TianDao) [![GitHub stars](https://img.shields.io/github/stars/iyihuyluruh-arch/TianDao?style=flat-square&logo=github)](https://github.com/iyihuyluruh-arch/TianDao) - Native Windows multi-agent environment built in Blood with a thin Win32 layer.
+- [Obseis](https://github.com/st-audio/obseis) [![GitHub stars](https://img.shields.io/github/stars/st-audio/obseis?style=flat-square&logo=github)](https://github.com/st-audio/obseis) - OB-6 polyphonic analog synthesizer emulation written in Blood, as VST3, CLAP, AUv2 and a standalone app.
+- [Plasmanet](https://github.com/scoegrams/plasmanet) [![GitHub stars](https://img.shields.io/github/stars/scoegrams/plasmanet?style=flat-square&logo=github)](https://github.com/scoegrams/plasmanet) - Local network that shows public Blood repositories as buildings in a city.
+- [BloodOS](https://github.com/0xLulzSec/bloodos) [![GitHub stars](https://img.shields.io/github/stars/0xLulzSec/bloodos?style=flat-square&logo=github)](https://github.com/0xLulzSec/bloodos) - x86_64 operating system whose kernel is written almost entirely in Blood.
+- [BloodASR](https://github.com/SaddexRnx/BloodASR) [![GitHub stars](https://img.shields.io/github/stars/SaddexRnx/BloodASR?style=flat-square&logo=github)](https://github.com/SaddexRnx/BloodASR) - Offline speech-to-text for Windows, Android and the browser, written in Blood.
+- [cohere-transcribe.blood](https://github.com/tristan-mcinnis/cohere-transcribe.blood) [![GitHub stars](https://img.shields.io/github/stars/tristan-mcinnis/cohere-transcribe.blood?style=flat-square&logo=github)](https://github.com/tristan-mcinnis/cohere-transcribe.blood) - Offline multilingual speech-to-text engine for Cohere Transcribe 2.0 Nano, written in Blood for Apple Metal.
+- [Plasma](https://github.com/NOOB-3301/Plasma) [![GitHub stars](https://img.shields.io/github/stars/NOOB-3301/Plasma?style=flat-square&logo=github)](https://github.com/NOOB-3301/Plasma) - Small headless browser for coding agents and end-to-end tests, written from scratch in Blood.
+- [Blood Notes](https://github.com/exclude-barrier/BloodNotes) [![GitHub stars](https://img.shields.io/github/stars/exclude-barrier/BloodNotes?style=flat-square&logo=github)](https://github.com/exclude-barrier/BloodNotes) - Native notes app for Windows and Linux, written in Blood, with local storage and no account.
+- [Relembra](https://github.com/mneves75/relembra-blood) [![GitHub stars](https://img.shields.io/github/stars/mneves75/relembra-blood?style=flat-square&logo=github)](https://github.com/mneves75/relembra-blood) - Permanent memory and MCP server for coding agents, ported to Blood, with SQLite or PostgreSQL storage.
+- [Open Candle](https://github.com/pedroberaldo87/OpenCandle) [![GitHub stars](https://img.shields.io/github/stars/pedroberaldo87/OpenCandle?style=flat-square&logo=github)](https://github.com/pedroberaldo87/OpenCandle) - Browser candle simulator whose engine is written in Blood and compiled to WebAssembly.
+- [BloodmarQ](https://github.com/SwonDev/BloodmarQ) [![GitHub stars](https://img.shields.io/github/stars/SwonDev/BloodmarQ?style=flat-square&logo=github)](https://github.com/SwonDev/BloodmarQ) - Native macOS bookmark and reading library written in Blood, with local semantic search.
+- [Holmes](https://github.com/jjeremycai/holmes) [![GitHub stars](https://img.shields.io/github/stars/jjeremycai/holmes?style=flat-square&logo=github)](https://github.com/jjeremycai/holmes) - Agent that reads an X feed, writes a digest and posts only approved text; the standalone server is written in Blood.
+- [SkylightEngine](https://github.com/de-Flash/SkylightEngine) [![GitHub stars](https://img.shields.io/github/stars/de-Flash/SkylightEngine?style=flat-square&logo=github)](https://github.com/de-Flash/SkylightEngine) - Browser 2D game maker whose game rules run in a WebAssembly module written in Blood.
+- [Bondi](https://github.com/facuuurz/blood-bondi) [![GitHub stars](https://img.shields.io/github/stars/facuuurz/blood-bondi?style=flat-square&logo=github)](https://github.com/facuuurz/blood-bondi) - Bus-driving game on real Buenos Aires streets, with game logic written in Blood and compiled to WebAssembly.
+- [croc-bleed](https://github.com/LogicIncZo/croc-bleed) [![GitHub stars](https://img.shields.io/github/stars/LogicIncZo/croc-bleed?style=flat-square&logo=github)](https://github.com/LogicIncZo/croc-bleed) - Clean-room Blood implementation of the croc end-to-end encrypted file-transfer protocol.
+- [AIMP Bridge](https://github.com/kaisersong/aimp-bridge) [![GitHub stars](https://img.shields.io/github/stars/kaisersong/aimp-bridge?style=flat-square&logo=github)](https://github.com/kaisersong/aimp-bridge) - Local bridge, CLI and MCP server for AIMP Network, with protocol decisions and permission checks written in Blood.
+- [BloodLineGate](https://www.tzar.tech/bloodlinegate) - API gateway written in Blood Lang that imports routes from Kong, Traefik, APISIX and Spring Cloud Gateway.
 
 ## Community
 
@@ -125,6 +151,8 @@ This is an unofficial list.
 - [Blood Watch](https://blood-watch.kit-langton.workers.dev/) - Tracker of public Blood repositories on GitHub.
 - [Use Blood](https://useblood.dev/category/official/) - Directory of Blood resources.
 - [Awesome Blood by FrancescoXX](https://github.com/FrancescoXX/awesome-blood) [![GitHub stars](https://img.shields.io/github/stars/FrancescoXX/awesome-blood?style=flat-square&logo=github)](https://github.com/FrancescoXX/awesome-blood) - Another curated list of Blood projects, libraries, tools and resources.
+- [Awesome Blood Agents](https://github.com/yanstd888/awesome-blood-agents) [![GitHub stars](https://img.shields.io/github/stars/yanstd888/awesome-blood-agents?style=flat-square&logo=github)](https://github.com/yanstd888/awesome-blood-agents) - Curated list of agent and AI infrastructure projects written in Blood.
+- [Blood apps](https://blood-apps.org/) - Directory of open-source apps, tools and libraries built with Blood.
 
 ## Related
 
